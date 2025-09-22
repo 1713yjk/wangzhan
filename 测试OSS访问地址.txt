@@ -1,0 +1,15 @@
+请在浏览器中测试以下地址，看哪个能访问：
+
+1. 直接上传的原始路径：
+https://azlg-website.oss-cn-hangzhou.aliyuncs.com/产品资料与图片/logo.png
+
+2. 如果创建了images文件夹：
+https://azlg-website.oss-cn-hangzhou.aliyuncs.com/images/logo.png
+
+3. 保持完整路径：
+https://azlg-website.oss-cn-hangzhou.aliyuncs.com/产品资料与图片/轮播图/瑜伽.png
+
+4. 其他可能的路径：
+https://azlg-website.oss-cn-hangzhou.aliyuncs.com/轮播图/瑜伽.png
+
+请告诉我哪个地址能正常显示图片！
